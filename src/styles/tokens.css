@@ -1,0 +1,102 @@
+/* KCK Caterers design tokens: the one place to change colour, type and rhythm. */
+:root {
+  /* Palette: dark ivory and parchment backgrounds, burgundy as the partner colour (dark bands,
+     buttons, accents), and champagne gold for every shine. Every text pairing passes WCAG AA.
+     Each colour also has an --rgb-* twin (space-separated channels) for see-through shades:
+     rgb(var(--rgb-gold) / 0.3). Change a colour here and the whole site follows. */
+  --cream: #ece1ce; /* main background: dark ivory */
+  --linen: #e2d3ba; /* alternate background: parchment */
+  --mist: #e8d9cb; /* rosé ivory: Approach and Gallery */
+  --paper: #f6efe2; /* cards and panels on ivory */
+  --surface: #f6efe2; /* solid card fill (FAQ, "When" panels) */
+  --wine-deep: #380b16; /* oxblood: footer, hero grade (14.5:1 with ivory) */
+  --wine: #5a1424; /* burgundy: dark bands and surfaces (11.4:1 with ivory) */
+  --wine-soft: #74203a; /* lighter burgundy for gradients and raised panels */
+  --ivory: #f4ebdc; /* text on burgundy */
+  --ivory-muted: #efe0d6; /* secondary text on burgundy (10:1) */
+  --gold: #dabd84; /* champagne on burgundy: hairlines, numbers, sparkles (7.4:1) */
+  --gold-soft: #bb9c62; /* outlined strokes, muted ornaments */
+  --gold-ornament: #a3833f; /* gold line art drawn on ivory */
+  --gold-ink: #6f5524; /* gold for TEXT on ivory (4.8–6.1:1) */
+  --accent: #6e1c2e; /* burgundy accent: dots, progress lines, active marks */
+  --accent-ink: #6e1c2e; /* burgundy for small TEXT on ivory: labels, numbers (7.6–9.8:1) */
+  --kandhari: #6b1a2c; /* primary buttons: burgundy plaque with a champagne rim */
+  --kandhari-hi: #8a2a40; /* top of the button gradient */
+  --kandhari-deep: #4a0f1d; /* bottom of the button gradient */
+  --leaf: #4d5c39;
+  --whatsapp: #4d5c39; /* WhatsApp tile: the one green, it is WhatsApp's own colour (6.1:1) */
+  --placeholder: #6b5d5c; /* form placeholder text (5.5:1 on paper) */
+
+  --rgb-wine-deep: 56 11 22;
+  --rgb-wine: 90 20 36;
+  --rgb-wine-soft: 116 32 58;
+  --rgb-ivory: 244 235 220;
+  --rgb-paper: 246 239 226;
+  --rgb-gold: 218 189 132;
+  --rgb-accent: 110 28 46;
+  --rgb-blush: 222 180 170;
+  --rgb-cta: 107 26 44;
+  --rgb-cta-deep: 74 15 29;
+  --rgb-ink: 42 29 32;
+
+  /* Section gradients: layered light over the section colour (the colour itself can fade
+     between sections underneath). */
+  --grad-ivory:
+    radial-gradient(120% 65% at 50% -5%, rgb(255 255 255 / 0.5), transparent 60%),
+    radial-gradient(60% 50% at 0% 85%, rgb(var(--rgb-gold) / 0.16), transparent 70%),
+    radial-gradient(70% 55% at 100% 100%, rgb(var(--rgb-wine) / 0.07), transparent 70%);
+  --grad-wine:
+    radial-gradient(85% 75% at 12% 0%, rgb(var(--rgb-wine-soft) / 0.95), transparent 62%),
+    radial-gradient(65% 60% at 100% 100%, rgb(var(--rgb-gold) / 0.16), transparent 70%),
+    linear-gradient(180deg, rgb(var(--rgb-wine) / 0), rgb(var(--rgb-wine-deep) / 0.75));
+  /* Light champagne for surfaces that light up, such as a button's hover tile. */
+  --grad-champagne: linear-gradient(105deg, #efdfba 0%, #fff8ea 45%, #e6d0a0 100%);
+
+  /* Champagne shine: polished gold with pearl highlights. Used for frames, rims, hairlines and
+     the shimmer in gold script and numerals. */
+  --frame-w: clamp(2px, 0.16vw, 3px);
+  --metal-stops: #9c7f45 0%, #c9ac72 14%, #e9d7a8 29%, #fff8e6 37%, #d4b97f 46%, #a88b52 60%, #c9ac72 74%, #f4e6c1 85%, #9c7f45 100%;
+  --sheen: linear-gradient(105deg, #8c7038 0%, #c4a465 22%, #f1deae 38%, #fffaf0 46%, #d9bf86 56%, #a98c4f 78%, #8c7038 100%);
+  /* Deeper champagne for shine on light backgrounds, so shiny words stay readable on ivory. */
+  --sheen-ink: linear-gradient(105deg, #5e4519 0%, #85692f 24%, #b39253 40%, #d6bb80 47%, #a3833f 56%, #6f5524 80%, #5e4519 100%);
+  --radius-media: 6px; /* photo boxes: clean rectangles, barely softened */
+
+  --ink: #2a1d20; /* body text on ivory: warm near-black (11–14:1) */
+  --ink-muted: #3f2f31; /* secondary text on ivory (10:1 or better) */
+  --line-dark: rgb(var(--rgb-gold) / 0.32);
+  --line-light: rgb(111 85 36 / 0.24);
+
+  /* Page background, tweened between sections by ScrollTrigger */
+  --page-bg: var(--cream);
+
+  /* Type */
+  --font-display: 'Cormorant Garamond Variable', 'Cormorant Garamond', Garamond, Georgia, serif;
+  --font-script: var(--font-display); /* gold accents: the display face in italic */
+  --font-didot: 'GFS Didot', Didot, 'Bodoni 72', Georgia, serif; /* big headlines only */
+  --font-label: 'Marcellus', 'Trajan Pro', Georgia, serif; /* menu, labels, buttons; echoes the logo */
+  --font-body: 'Jost Variable', Jost, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --fs-h1: clamp(3.5rem, 11vw, 10rem);
+  --fs-h2: clamp(2.6rem, 6.2vw, 5.75rem);
+  --fs-h3: clamp(1.6rem, 2.6vw, 2.25rem);
+  --fs-lead: clamp(1.25rem, 2vw, 1.6rem);
+  --fs-body: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+  --fs-small: 0.875rem;
+  --fs-eyebrow: 0.75rem;
+
+  /* Rhythm */
+  --gutter: clamp(16px, 4.5vw, 64px);
+  --max: 1360px;
+  --section-y: clamp(5.5rem, 12vw, 11rem);
+  --radius-pill: 999px;
+  --radius-card: 20px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); /* ≈ expo.out */
+  --ease-soft: cubic-bezier(0.33, 1, 0.68, 1); /* ≈ power3.out */
+  --dur: 0.8s;
+
+  --z-header: 50;
+  --z-float: 60;
+  --z-overlay: 80;
+}

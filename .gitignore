@@ -1,0 +1,20 @@
+# Dependencies and build output
+node_modules
+dist
+*.tsbuildinfo
+
+# Local environment (real values live in Netlify's environment variables)
+.env
+.env.local
+
+# Logs and editor / tool folders
+*.log
+.DS_Store
+.netlify
+
+# The original design brief: kept locally, not part of the website
+KCK_Banquets_Redesign_Prompt.md
+
+# Temporary reference videos used during design reviews
+public/__ref
+incoming/
