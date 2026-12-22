@@ -45,6 +45,14 @@ const config = {
   'svc-desserts': { kind: 'photo', widths: [480, 800, 1200] },
   'svc-service': { kind: 'photo', widths: [480, 800, 1200] },
   'step-venue': { kind: 'photo', widths: [480, 800, 1200] },
+  // Service cards ("More than just catering"): photos supplied by the client, small originals kept at their own size.
+  'service-buffet': { kind: 'photo', widths: [480, 900] },
+  'service-live': { kind: 'photo', widths: [480, 554] },
+  'service-drinks': { kind: 'photo', widths: [480, 583] },
+  'service-dining': { kind: 'photo', widths: [480, 541] },
+  'service-venue': { kind: 'photo', widths: [480, 554] },
+  // Table styling card: Pexels photo 5038739 (free licence).
+  'service-table': { kind: 'photo', widths: [480, 800, 1200] },
   'kck-logo': { kind: 'art', widths: [260, 517] },
   'kck-caterers-logo': { kind: 'art', widths: [160, 320, 480, 800], trim: true },
   'bridal-showers': { kind: 'art', widths: [171] },
@@ -66,13 +74,15 @@ const config = {
   'onam-sadya-spread': { kind: 'photo', widths: [600, 1000, 1600] },
   'onam-payasams': { kind: 'photo', widths: [600, 1000, 1600] },
   // About mosaic: small tiles cut from the client's collage, kept at their own size.
-  'about-spread': { kind: 'photo', widths: [414] },
+  'about-fish-curry': { kind: 'photo', widths: [480, 800, 1200] },
   'about-prawn': { kind: 'photo', widths: [336] },
-  'about-dining': { kind: 'photo', widths: [443] },
+  'about-breakfast': { kind: 'photo', widths: [480, 800] },
   'about-hall': { kind: 'photo', widths: [157] },
   'about-biryani': { kind: 'photo', widths: [159] },
   'about-fishcurry': { kind: 'photo', widths: [167] },
   'about-beef': { kind: 'photo', widths: [155] },
+  // Large mosaic photo: Pexels photo 14132112 (free licence).
+  'about-sadya': { kind: 'photo', widths: [480, 800, 1200] },
 };
 
 fs.mkdirSync(OUT, { recursive: true });

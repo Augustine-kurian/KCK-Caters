@@ -185,7 +185,7 @@ export function Approach() {
   }, [step]);
 
   return (
-    <section ref={root} className="approach" id="approach" data-theme="light" data-tone="mist" aria-labelledby="approach-title">
+    <section ref={root} className="approach" id="services" data-theme="light" data-tone="mist" aria-labelledby="services-title">
       <div className="approach__glow" aria-hidden="true">
         <span />
         <span />
@@ -193,7 +193,7 @@ export function Approach() {
       </div>
 
       <div className="container approach__head">
-        <h2 id="approach-title" className="display-2" data-reveal="lines">
+        <h2 id="services-title" className="display-2" data-reveal="lines">
           {approach.heading}
         </h2>
         <p className="approach__intro" data-reveal="para">

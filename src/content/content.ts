@@ -40,7 +40,7 @@ export const nav = {
   left: [
     { label: 'About', href: '#about' },
     { label: 'Events', href: '#events' },
-    { label: 'Services', href: '#approach' },
+    { label: 'Services', href: '#services' },
   ],
   right: [
     { label: 'Awards', href: '#awards' },
@@ -73,10 +73,10 @@ export const about = {
   // Mosaic of our food and spaces, cut from the client's collage. area = its place in the grid.
   mosaic: [
     { name: 'about-hall', area: 'hall', alt: 'A KCK dining hall lit by hanging glass lights' },
-    { name: 'about-spread', area: 'spread', alt: 'A Kerala feast of appam, stew, curries and pickles' },
+    { name: 'about-fish-curry', area: 'spread', alt: 'A bowl of red Kerala fish curry held over a table of dishes and a banana leaf' },
     { name: 'about-prawn', area: 'prawn', alt: 'A grilled prawn served on a slate platter' },
     { name: 'about-biryani', area: 'biryani', alt: 'Kerala biryani with chutneys' },
-    { name: 'about-dining', area: 'dining', alt: 'A KCK dining room dressed in yellow and marigold for a celebration' },
+    { name: 'about-breakfast', area: 'dining', alt: 'A Kerala breakfast spread with appam, puttu, idiyappam, stew and curries' },
     { name: 'about-fishcurry', area: 'fish', alt: 'Tapioca with a red Kerala fish curry' },
     { name: 'about-beef', area: 'beef', alt: 'Kerala beef roast in a clay pot' },
   ],
@@ -146,7 +146,7 @@ export const cuisines = {
   list: ['Kerala', 'Indian', 'South Indian', 'Continental', 'Pan-Asian'],
 };
 
-// "More than just catering": the services carousel (section id stays #approach).
+// "More than just catering": the services carousel (section id #services).
 export const approach = {
   eyebrow: 'Our services',
   heading: 'More than just catering.',
@@ -157,29 +157,29 @@ export const approach = {
       title: 'Buffets',
       body: 'Beautifully presented spreads designed around your occasion.',
       icon: 'buffet',
-      image: 'svc-buffet',
-      imageAlt: 'A buffet counter of covered chafing dishes with Indian curries under warm lights',
+      image: 'service-buffet',
+      imageAlt: 'Chefs making dosas at a South Indian buffet counter with idli, vada and chutneys',
     },
     {
       title: 'Table Styling & Décor',
       body: 'Tables dressed to suit the look and feel of your celebration.',
       icon: 'decor',
-      image: 'svc-decor',
-      imageAlt: 'A reception table dressed with gold candlesticks, white flowers and glassware',
+      image: 'service-table',
+      imageAlt: 'A long reception table dressed with pastel flowers, glassware and folded napkins',
     },
     {
       title: 'Live Counter',
       body: 'Freshly prepared experiences that bring the excitement to your event.',
       icon: 'live',
-      image: 'svc-live',
-      imageAlt: 'A chef tossing a flaming pan at a live counter',
+      image: 'service-live',
+      imageAlt: 'A chef lifting a fresh appam from the pan at an appam station',
     },
     {
       title: 'Welcome Drink & Bar Counters',
       body: 'Refreshing drinks to greet your guests and keep them going.',
       icon: 'drinks',
-      image: 'svc-drinks',
-      imageAlt: 'An assortment of welcome drinks and mocktails on a marble counter',
+      image: 'service-drinks',
+      imageAlt: 'Rows of mint and lime welcome drinks topped with edible flowers',
     },
     {
       title: 'Desserts & Sweet Stations',
@@ -192,15 +192,15 @@ export const approach = {
       title: 'Curated Dining Experiences',
       body: 'A team that takes care of the dining experience from start to finish.',
       icon: 'service',
-      image: 'svc-service',
-      imageAlt: 'A server in white gloves setting a reception table'
+      image: 'service-dining',
+      imageAlt: 'A server offering a tray of orange juice in flute glasses to a guest'
     },
     {
       title: 'Dining & Venue Setup',
       body: 'Extra dining touches and a venue set up to suit your celebration.',
       icon: 'venue',
-      image: 'step-venue',
-      imageAlt: 'A banquet hall dressed with flowers, chandeliers and long dining tables',
+      image: 'service-venue',
+      imageAlt: 'A chef cooking at a station set up with stacked plates at an evening event',
     },
   ],
 };
