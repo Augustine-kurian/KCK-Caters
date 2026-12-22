@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kck-banquets.vercel.app/sitemap.xml
+Sitemap: https://kckcaterers.com/sitemap.xml
